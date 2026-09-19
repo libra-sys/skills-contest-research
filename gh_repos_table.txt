@@ -1,0 +1,60 @@
+﻿鎬讳粨搴撴暟: 45  (绉? 6  鍏? 39)
+========================================================================
+### A. 鍛藉悕寮傚父 / 鐤戜技璇缓
+    4921KB [绉乚 2026-05-06 -
+
+### B. 鍚屾棩鎵归噺鐢熸垚 (>=3 涓悓澶╁垱寤? 鐤戞ā鏉?filler)
+  2026-05-31: 11 涓?-> viral-content-analyzer, technical-debt-diagnostic, smart-question-generator, smart-meeting-minutes, smart-contract-reviewer, multi-channel-content-distribution, medical-literature-review, industrial-equipment-diagnostics, financial-report-analyzer, ecommerce-competitor-analysis, customer-service-quality-auditor
+  2026-06-19: 3 涓?-> image-to-excel-pixelart, FridgeChef, zhangzhong-qiankun
+  2026-08-24: 3 涓?-> campus-skill-factory, fjlzy-campus-baishitong, github-practice-report
+  2026-09-08: 5 涓?-> vocational-skills-competition-research, screenshot-reverse-engineer, reverse-engineering-fusion, docx-to-kaoshibao, workbuddy-expert-weigher
+
+### C. 涔呮湭鏇存柊 (push < 2026-08-01) 鎸夊ぇ灏?
+  279715KB [绉乚 2026-06-19 zhangzhong-qiankun
+   17136KB [鍏琞 2026-03-01 smart-glasses-management
+    5120KB [鍏琞 2026-03-01 ai-glasses-platform
+    4921KB [绉乚 2026-05-06 -
+    1781KB [鍏琞 2026-05-30 city-public-opinion-monitor
+    1765KB [鍏琞 2026-05-31 multi-channel-content-distribution
+    1755KB [鍏琞 2026-05-31 medical-literature-review
+    1754KB [鍏琞 2026-05-31 financial-report-analyzer
+    1750KB [鍏琞 2026-05-31 ecommerce-competitor-analysis
+    1749KB [鍏琞 2026-05-31 customer-service-quality-auditor
+    1745KB [鍏琞 2026-05-31 industrial-equipment-diagnostics
+    1744KB [鍏琞 2026-05-31 smart-contract-reviewer
+    1740KB [鍏琞 2026-05-31 smart-meeting-minutes
+    1087KB [绉乚 2026-07-02 shuagent
+     542KB [鍏琞 2026-06-19 image-to-excel-pixelart
+     288KB [鍏琞 2026-07-31 InfiniShow
+     195KB [鍏琞 2026-06-04 ai-workflow-orchestrator
+      62KB [鍏琞 2026-05-28 MedLoop
+      40KB [鍏琞 2026-06-04 subagent-evaluator
+      39KB [鍏琞 2026-03-01 web
+      36KB [鍏琞 2026-03-08 douban-top250-analysis
+      30KB [鍏琞 2026-05-31 viral-content-analyzer
+      28KB [鍏琞 2026-05-31 smart-question-generator
+      26KB [鍏琞 2026-05-31 technical-debt-diagnostic
+      25KB [绉乚 2026-06-10 my-writing-style
+      19KB [鍏琞 2026-05-30 skillsbench-evaluator
+
+### D. 杩戞湡娲昏穬 (push >= 2026-08-20) 澶ф鐜囨湁浠峰€?
+      28KB [鍏琞 2026-08-24 campus-skill-factory
+    2091KB [鍏琞 2026-08-24 fjlzy-campus-baishitong
+      23KB [鍏琞 2026-08-24 github-practice-report
+      27KB [鍏琞 2026-08-25 fjlzy-campus-quest
+      28KB [鍏琞 2026-08-25 fjlzy-memory-forge
+      23KB [鍏琞 2026-08-26 fjlzy-hundred-doors
+      28KB [鍏琞 2026-08-26 fjlzy-time-postman
+      18KB [鍏琞 2026-08-28 dachuang-register-helper
+       4KB [鍏琞 2026-09-08 vocational-skills-competition-research
+       6KB [鍏琞 2026-09-08 screenshot-reverse-engineer
+      20KB [鍏琞 2026-09-08 reverse-engineering-fusion
+       5KB [鍏琞 2026-09-08 docx-to-kaoshibao
+    1306KB [鍏琞 2026-09-08 workbuddy-expert-weigher
+      21KB [鍏琞 2026-09-09 model-tier-advisor
+     598KB [绉乚 2026-09-10 course-reminder
+    2089KB [鍏琞 2026-09-11 cisco-knowledge-base
+      33KB [鍏琞 2026-09-11 FridgeChef
+     323KB [鍏琞 2026-09-11 MetaFix-Orchestrator
+     231KB [绉乚 2026-09-12 vinyl-cv
+DONE

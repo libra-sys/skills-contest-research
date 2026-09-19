@@ -1,0 +1,46 @@
+﻿libra-sys/vinyl-cv	鎶婃瘡涓€娈电粡鍘嗗仛鎴愪竴寮犲敱鐗囷紝闇€瑕佹椂鍐嶆帓鎴愪竴浠借兘鎶曞嚭鍘荤殑绠€鍘嗐€傛湰鍦颁紭鍏堢殑浜屾鍏冮鏍肩畝鍘嗙鐞嗗伐鍏枫€?private	2026-09-12T15:57:45Z
+libra-sys/cisco-knowledge-base	CCNA/CCNP 缃戠粶鎶€鏈煡璇嗗簱锛氱煡璇嗗浘璋?+ 鐭ヨ瘑搴?+ 闂瓟绯荤粺	public	2026-09-11T14:30:24Z
+libra-sys/MetaFix-Orchestrator	绔埌绔嚜鍔ㄥ寲淇浠ｇ爜缂洪櫡	public	2026-09-11T14:30:15Z
+libra-sys/FridgeChef	鏅鸿兘鍐扮椋熻氨绠＄悊宸ュ叿 - 鍩轰簬AI鐨勯鏉愯瘑鍒笌椋熻氨鐢熸垚	public	2026-09-11T14:30:05Z
+libra-sys/course-reminder	璇剧▼鎻愰啋 鈥斺€?绾?Java 鍘熺敓 Android 璇捐〃涓庝笂璇炬彁閱?App锛堝惈瀹屾暣鐗?/ 鏋佺畝鐗堬級	private	2026-09-10T13:54:05Z
+libra-sys/model-tier-advisor	An 87-token agent rule that flags model/task mismatch in one line, then proceeds. Vendor-neutral, no auto-switching, zero dependencies.	public	2026-09-09T03:27:34Z
+libra-sys/vocational-skills-competition-research	鑱屼笟闄㈡牎鎶€鑳藉ぇ璧涜禌閬撹皟鐮旓紝瀹樻柟鍙ｅ緞 + 鏈渷鑾峰鍚嶅崟绔炰簤鍒嗘瀽 + 澶囪禌鏃堕棿绾?鈥?WorkBuddy Skill	public	2026-09-08T15:36:35Z
+libra-sys/screenshot-reverse-engineer	鎶?UI 鎴浘閫嗗悜鎴?AI 鍓嶇寮€鍙戞彁绀鸿瘝 + 缁撴瀯鍖栭〉闈㈠姛鑳借璁℃枃妗?鈥?WorkBuddy Skill	public	2026-09-08T15:35:35Z
+libra-sys/reverse-engineering-fusion	鐢?ORRI 鏂规硶璁烘彁鍙栧苟铻嶅悎澶栭儴绯荤粺鏍稿績璁捐锛岄€傜敤浜庣珵鍝佽瀺鍚堛€佸崗璁彁鍙栥€佹灦鏋勯噸鏋?鈥?WorkBuddy Skill	public	2026-09-08T15:35:04Z
+libra-sys/docx-to-kaoshibao	鎶?Word 鏂囨。锛堝惈鎵弿/OCR锛変腑鐨勯€夋嫨棰樿浆鎴愯€冭瘯瀹濆彲涓€閿鍏ョ殑 Excel 棰樺簱 鈥?WorkBuddy Skill	public	2026-09-08T15:34:32Z
+libra-sys/workbuddy-expert-weigher	鏉冭　鑰?The Weigher 鈥?涓嶅姖鍜屻€佷笉鐓藉姩銆佸彧绠楄处鐨勭悊鎬у喅绛栭【闂紙WorkBuddy Expert + Skill锛?public	2026-09-08T15:05:55Z
+libra-sys/dachuang-register-helper	澶у鐢熷垱鏂板ぇ璧涳紙澶у垱缃戯級鎶ュ悕鍏ㄦ祦绋?WorkBuddy Skill锛氶」鐩柟妗堣瀺鍚堛€侀€愬瓧娈靛～鍐欒鍒欍€佽鍒掍功鐢熸垚銆侀伩鍧戞竻鍗?public	2026-08-28T16:08:19Z
+libra-sys/fjlzy-hundred-doors	绂忓缓鏋椾笟鑱屼笟鎶€鏈闄⑩€斾竴鐧炬墖闂細骞宠瀹囧畽脳鍓ф湰鏉€DM脳鏈€鍚庝竴澶╂ā鎷熷櫒锛屾帹寮€浠绘剰涓€鎵囬棬浣撻獙涓嶄竴鏍风殑澶у鐢熸椿 Skill	public	2026-08-26T09:44:59Z
+libra-sys/fjlzy-time-postman	绂忓缓鏋椾笟鑱屼笟鎶€鏈闄⑩€旀椂闂撮偖宸細鏃堕棿鑳跺泭脳鏍戞礊鍥炲０脳骞宠瀹囧畽鐨勪笁鍚堜竴璺ㄦ椂绌烘儏鎰熻缃?Skill	public	2026-08-26T09:31:01Z
+libra-sys/fjlzy-campus-quest	鏋楄亴闄㈡牎鍥閬囪 鈥?鏂囧瓧鎺㈤櫓脳椋熷爞鎶藉崱脳鍔ㄦ极NPC浜掑姩鐨勬牎鍥父鎴?Skill	public	2026-08-25T16:16:44Z
+libra-sys/fjlzy-memory-forge	鏋楄亴闄㈣蹇嗗伐鍧?Skill锛氭牎鍥鍥?+ 姣曚笟绾康鍐?+ 鍏ㄧ彮浜鸿鍗★紝鍥涘眰闄嶇骇閾句繚闅滀换浣曠幆澧冨彲鐢?public	2026-08-25T14:39:29Z
+libra-sys/campus-skill-factory	姣嶆牎鐧句簨閫?Skill 宸ュ巶锛氫互鎴愮啛鏋舵瀯涓烘ā鏉匡紝鎻愪緵姣嶆牎鏁版嵁鍗冲彲蹇€熺敓鎴愪换鎰忓鏍＄殑鏍″洯鐧句簨閫?Skill锛堝疂钘忔瘝鏍kill澶ц禌浣滃搧锛?public	2026-08-24T17:42:19Z
+libra-sys/fjlzy-campus-baishitong	绂忓缓鏋椾笟鑱屼笟鎶€鏈闄⑩€旀牎鍥櫨浜嬮€?Skill锛堝疂钘忔瘝鏍kill澶ц禌鍙傝禌浣滃搧锛夛細瀛︽牎姒傚喌銆佹柊鐢熸寚鍗椼€侀€夎鏀荤暐銆佹牎鍥墦鍗°€佸喎鐭ヨ瘑搴撱€佸畼鏂圭敵璇疯〃妯℃澘锛屽府鍔╂柊鐢熷揩閫熶簡瑙ｅ鏍°€佽瀺鍏ユ牎鍥敓娲汇€?public	2026-08-24T15:23:11Z
+libra-sys/github-practice-report	WorkBuddy Skill: generate a Chinese social practice report (.docx) from your GitHub repositories 鈥?repo discovery, HTML mockup screenshots via Playwright + Edge, Word generation via python-docx.	public	2026-08-24T14:01:09Z
+libra-sys/InfiniShow	InfiniShow 鈥?A trusted business insight engine powered by InfiniSynapse, providing traceable AI-driven business analysis for small and medium merchants.	public	2026-07-31T13:47:17Z
+libra-sys/shuagent	shuagent	private	2026-07-02T15:00:32Z
+libra-sys/image-to-excel-pixelart	鍥剧墖杞珽xcel鍍忕礌鐢诲伐鍏?- 灏嗕换鎰忓浘鐗囪浆鎹负Excel鏍煎紡鐨勫儚绱犵敾	public	2026-06-19T16:00:36Z
+libra-sys/zhangzhong-qiankun		private	2026-06-19T15:49:00Z
+libra-sys/my-writing-style	QoderWork Skill: 涓汉涓枃灏忚鍐欎綔椋庢牸 鈥?sensory-dense prose, short-sentence beats, object symbolism	private	2026-06-10T14:11:52Z
+libra-sys/subagent-evaluator		public	2026-06-04T03:39:09Z
+libra-sys/ai-workflow-orchestrator	馃 澶氭櫤鑳戒綋鍗忎綔鐨勮嚜鍔ㄥ寲宸ヤ綔娴佺紪鎺掔郴缁?public	2026-06-04T03:23:29Z
+libra-sys/viral-content-analyzer	鐖嗘澶氱淮搴︽媶瑙?浼犳挱娼滃姏璇勫垎+鍙鐢ㄥ叕寮?public	2026-05-31T15:12:13Z
+libra-sys/technical-debt-diagnostic	浠ｇ爜鎵弿+浠ｇ爜姘斿懗+鏋舵瀯鑵愬寲+鍋胯繕璺嚎鍥?public	2026-05-31T15:05:25Z
+libra-sys/smart-question-generator	Bloom鍒嗙被娉曡嚜鍔ㄥ嚭棰?闅惧害鏍囧畾+鏅鸿兘缁勫嵎	public	2026-05-31T14:52:27Z
+libra-sys/smart-meeting-minutes	smart-meeting-minutes	public	2026-05-31T12:30:08Z
+libra-sys/smart-contract-reviewer	smart-contract-reviewer	public	2026-05-31T12:22:09Z
+libra-sys/multi-channel-content-distribution	multi-channel-content-distribution	public	2026-05-31T12:14:58Z
+libra-sys/medical-literature-review	medical-literature-review	public	2026-05-31T09:07:20Z
+libra-sys/industrial-equipment-diagnostics	industrial-equipment-diagnostics	public	2026-05-31T08:58:41Z
+libra-sys/financial-report-analyzer	financial-report-analyzer	public	2026-05-31T08:46:26Z
+libra-sys/ecommerce-competitor-analysis	ecommerce-competitor-analysis	public	2026-05-31T08:34:24Z
+libra-sys/customer-service-quality-auditor	customer-service-quality-auditor	public	2026-05-31T08:28:54Z
+libra-sys/city-public-opinion-monitor	city-public-opinion-monitor	public	2026-05-30T15:44:05Z
+libra-sys/skillsbench-evaluator		public	2026-05-30T13:48:33Z
+libra-sys/MedLoop	MedLoop 鈥?鏅鸿兘瀵艰瘖 + 闅忚 Agent	public	2026-05-28T09:55:55Z
+libra-sys/-		private	2026-05-06T13:46:37Z
+libra-sys/douban-top250-analysis	douban-top250-analysis	public	2026-03-08T15:02:59Z
+libra-sys/web	鍙鍖?public	2026-03-01T14:08:03Z
+libra-sys/ai-glasses-platform		public	2026-03-01T13:54:01Z
+libra-sys/smart-glasses-management	绋嬪簭	public	2026-03-01T11:50:05Z
+===LIST DONE===

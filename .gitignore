@@ -1,0 +1,16 @@
+# 本地凭据与缓存，禁止提交
+gh_auth.txt
+gh_check.txt
+cookies.json
+_env.txt
+_proc.txt
+.env
+
+# 浏览器Profile与本地记忆，含登录数据，禁止提交
+.xhs-profile/
+.workbuddy/
+
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
