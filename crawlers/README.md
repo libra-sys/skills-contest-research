@@ -11,13 +11,45 @@ crawlers/
   github/        github_repos.py    —— GitHub 开源项目（官方 API，无需登录）
   papers/        papers.py          —— 论文（OpenAlex，免费无 key）
   bilibili/      bili_search.py     —— B站视频 + 评论（wbi 签名，匿名）
-  xiaohongshu/   xhs_spider.py      —— 小红书笔记 + 评论（Playwright + 登录 cookie）
+  xiaohongshu/   xhs_spider.py      —— 小红书笔记 + 评论（旧版：Playwright + 导入 cookie，风控受限）
+                 xhs_cdp_spider.py  —— 小红书笔记 + 评论（新版：CDP 接管真实 Edge，推荐）
   build_summary.py                  —— 汇总生成归纳文档
 data/           各平台原始 CSV/JSONL
 docs/           三赛道项目资料归纳.md（由 build_summary.py 生成）
 ```
 
 Python 环境：`C:\Users\吴海睿\.workbuddy\binaries\python\envs\default\Scripts\python.exe`
+
+## ⭐ 小红书新版 CDP 爬虫（2026-11-26 新增，推荐用这个）
+
+旧版 `xhs_spider.py` 用「导出 cookie → 注入空 Chromium」，因 cookie 与设备指纹错配触发"设备登录超限"。
+新版 `xhs_cdp_spider.py` 直接 CDP 接管**已登录的真实 Edge**，cookie 与指纹同源，从根上避开风控；
+详情页通过"搜索页真实点击卡片（带 xsec_token）"进入，绕过裸 URL 的 300031 风控，评论可采。
+
+**关键坑**：Edge/Chrome 136+ 起，**用默认 user-data-dir 时 `--remote-debugging-port` 会被静默忽略**。
+必须用**专用非默认目录**启动 Edge：
+
+```bash
+# 1. 退出所有 Edge
+taskkill /F /IM msedge.exe
+# 2. 专用 profile 启动（Git Bash）
+"/c/Program Files (x86)/Microsoft/Edge/Application/msedge.exe" \
+  --remote-debugging-port=9222 \
+  --user-data-dir="C:/Users/吴海睿/edge-xhs-profile"
+# 3. 在这个 Edge 里登录小红书（一次即可，profile 会记住）
+# 4. 验证：访问 http://localhost:9222/json/version 返回标准 JSON
+```
+
+采集命令（默认关键词表 = 中华传统技艺赛道 + 同类赛事活动，不限具体技艺）：
+
+```bash
+python crawlers/xiaohongshu/xhs_cdp_spider.py --dry-run              # 验证连通+登录
+python crawlers/xiaohongshu/xhs_cdp_spider.py --keyword 技能大赛 --comment-top 3
+python crawlers/xiaohongshu/xhs_cdp_spider.py --comment-top 3        # 全量 12 组关键词
+# 输出：脚本所在目录/xhs_cdp_data/{notes.csv, comments.csv, notes_raw.jsonl}
+```
+
+登录判据用「头像存在 + 无登录按钮」，不看 cookie（未登录也会种占位 web_session）。
 
 ## 运行命令（均在 `I:\技能赛` 目录下）
 
