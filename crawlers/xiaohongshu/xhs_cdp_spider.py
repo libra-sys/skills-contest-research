@@ -95,8 +95,13 @@ def parse_card(it):
             (x[:2].isdigit() and ":" in x)
         )]
         if len(lines) >= 2:
-            user = lines[0][:80]
-            title = lines[1][:200]
+            # 卡片内文本顺序不固定（有时作者在前、有时标题在前），按长度判断：
+            # 标题通常更长/更完整，作者名通常短且像用户名
+            a, b = lines[0], lines[1]
+            if len(a) >= len(b):
+                title, user = a[:200], b[:80]
+            else:
+                title, user = b[:200], a[:80]
         elif len(lines) == 1:
             title = lines[0][:200]
         return {"note_id": note_id, "title": title, "user": user, "likes": likes,
